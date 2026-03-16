@@ -1,0 +1,43 @@
+# AML Mule Detection Pipeline - Requirements
+
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.21.0
+pyarrow>=10.0.0
+scipy>=1.9.0
+
+# Database
+duckdb>=0.7.0
+
+# Machine Learning - CatBoost (required)
+catboost>=1.1.0
+
+# Machine Learning - LightGBM (optional but recommended)
+lightgbm>=3.3.0
+
+# Machine Learning - XGBoost (optional but recommended)
+xgboost>=1.7.0
+
+# Machine Learning - Scikit-learn (required)
+scikit-learn>=1.2.0
+python-louvain
+
+# Reporting (for generate_report.py)
+matplotlib>=3.7.0
+
+
+# Optional change-point detection for window scoring
+ruptures>=1.1.8
+
+# Model serialization
+joblib>=1.2.0
+
+# Note: Install all dependencies with:
+# pip install -r requirements.txt
+
+# For GPU acceleration with CatBoost (optional):
+# pip install catboost[gpu]
+
+# For full functionality, install all optional packages:
+# pip install -r requirements.txt
+

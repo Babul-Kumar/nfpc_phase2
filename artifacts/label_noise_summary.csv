@@ -1,0 +1,9 @@
+metric,count,positive_rate_with_flag
+missing_reason,93653,0.0026160400627849617
+flagged_branch_mismatch,1508,1.0
+flag_far_after_last_txn,1065,1.0
+routine_investigation,705,1.0
+flag_after_history,559,1.0
+flag_before_opening,154,1.0
+flag_before_history,46,1.0
+flag_before_first_txn,14,1.0
